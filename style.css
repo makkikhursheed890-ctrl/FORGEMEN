@@ -448,3 +448,136 @@ body {
     min-height: 60px;
   }
 }
+/* ============================================================
+   TRUST BADGES SECTION START
+   ============================================================ */
+
+/* Section ka background aur spacing */
+.trust-section {
+  background-color: #f5f0e8;
+  font-family:SofiaPro, Arial, sans-serif;
+  padding: 56px 0px;
+}
+
+/* Container: content ko center mein rakhta hai */
+.trust-container {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Har item (icon + text) ka wrapper */
+.trust-item {
+  max-width: 420px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 10px;
+}
+
+/* Badge icon ka size */
+.trust-icon {
+  flex-shrink: 0;
+  width: 150px;
+  height: 150px;
+}
+
+.trust-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.trust-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Heading aur paragraph ka style */
+.trust-text h3 {
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin: 0;
+  line-height: 30px;
+}
+
+.trust-text p {
+  font-size: 14px;
+  color: rgba(90, 90, 90, 1);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ============================================================
+   RESPONSIVE (ALL MEDIA QUERIES)
+   ============================================================ */
+
+/* ----- max-width queries (bade se chhote) ----- */
+
+/* Tablet aur mobile (1024px tak): structure stack hota hai, har item ke neeche border */
+@media (max-width: 1024px) {
+  .trust-section {
+    padding: 40px 0px;
+  }
+
+  .trust-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .trust-item {
+    width: 100%;
+    padding: 0px 10px 24px;
+    border-bottom: 1px solid #d6cfc2;
+    max-width:100%;
+  }
+
+  /* Aakhri item ke neeche border nahi */
+  .trust-item:last-child {
+    padding:0 10px;
+    border-bottom: none;
+  }
+
+  .trust-icon {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+/* Mobile (480px): chhote font aur icon */
+@media (max-width: 480px) {
+  .trust-section {
+    padding: 24px 0px;
+  }
+
+  .trust-item {
+    width: 100%;
+    max-width: 100%;
+    flex-direction: row;
+    text-align: left;
+    border-bottom: 1px solid rgba(216, 207, 184, 1);
+    padding: 0 10px 24px;
+  }
+
+  .trust-icon {
+    width: 120px;
+    height: 120px;
+  }
+
+  .trust-text h3 {
+   font-size: 16px;
+        line-height: 1.2;
+  }
+
+  .trust-text p {
+    font-size: 14px;
+  }
+}
+
+/* ============================================================
+   TRUST BADGES SECTION END
+   ============================================================ */
