@@ -765,6 +765,10 @@ body {
   .cs-content p {
     font-size: 18px;
   }
+    .cs-section img{
+    width:335px;
+    margin:auto;
+  }
 }
 
 /* ============================================================
