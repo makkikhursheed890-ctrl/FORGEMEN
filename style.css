@@ -455,7 +455,7 @@ body {
 /* Section ka background aur spacing */
 .trust-section {
   background-color: #f5f0e8;
-  font-family:SofiaPro, Arial, sans-serif;
+  font-family: SofiaPro, Arial, sans-serif;
   padding: 56px 0px;
 }
 
@@ -533,12 +533,12 @@ body {
     width: 100%;
     padding: 0px 10px 24px;
     border-bottom: 1px solid #d6cfc2;
-    max-width:100%;
+    max-width: 100%;
   }
 
   /* Aakhri item ke neeche border nahi */
   .trust-item:last-child {
-    padding:0 10px;
+    padding: 0 10px;
     border-bottom: none;
   }
 
@@ -569,8 +569,8 @@ body {
   }
 
   .trust-text h3 {
-   font-size: 16px;
-        line-height: 1.2;
+    font-size: 16px;
+    line-height: 1.2;
   }
 
   .trust-text p {
@@ -580,4 +580,193 @@ body {
 
 /* ============================================================
    TRUST BADGES SECTION END
+   ============================================================ */
+
+/* ============================================================
+   CORTISONE / TRIPLE METHOD SECTION START
+   ============================================================ */
+
+/* Section ka background aur spacing */
+.cs-section {
+  background-color: #fff;
+  padding: 40px 0;
+}
+.cs-section img {
+  border-radius: 14px;
+}
+
+/* Container: content ko center mein rakhta hai */
+.cs-container {
+  max-width: 1260px;
+  margin: 0 auto;
+}
+
+/* Top main heading: poori width mein center */
+.cs-main-title {
+  font-size: 44px;
+  line-height: 48.4px;
+  font-weight: 700;
+  text-align: center;
+  color: #2b2b2b;
+  padding: 40px 0;
+}
+
+/* Highlight text ka brown color */
+.highlight {
+  color: #a45b2c;
+}
+
+/* Har section heading ka common style */
+.cs-heading {
+  font-size: 44px;
+  line-height: 48.4px;
+  font-weight: 700;
+  color: #2b2b2b;
+  margin-bottom: 24px;
+}
+
+/* Paragraph ka style */
+.cs-content p {
+  font-size: 20px;
+  line-height: 32px;
+  color: #222;
+  margin-bottom: 24px;
+}
+.cs-row-2 .cs-content p:last-of-type {
+  margin-bottom: 0;
+}
+.cs-row-1 .cs-content p:last-of-type {
+  margin-bottom: 0;
+}
+
+/* Image ko container ke andar fit karta hai */
+.cs-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ----- ROW 1: desktop par 2 columns (image left, content right) ----- */
+.cs-row-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  margin-bottom: 60px;
+  padding: 0 20px;
+}
+
+/* ----- ROW 2: desktop par grid areas ----- */
+/* Title aur content left column mein, image right column mein */
+.cs-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "title image"
+    "content image";
+  gap: 0px 50px;
+  padding: 0 20px;
+  align-items: center;
+}
+
+.cs-row-2 .cs-title {
+  grid-area: title;
+}
+
+.cs-row-2 .cs-image {
+  grid-area: image;
+}
+
+.cs-row-2 .cs-content {
+  grid-area: content;
+}
+
+/* ============================================================
+   RESPONSIVE (ALL MEDIA QUERIES)
+   ============================================================ */
+
+/* ----- max-width queries (bade se chhote) ----- */
+
+/* Tablet (992px) */
+@media (max-width: 992px) {
+  .cs-main-title {
+    font-size: 32px;
+  }
+
+  .cs-heading {
+    font-size: 30px;
+  }
+
+  .cs-row-1,
+  .cs-row-2 {
+    gap: 30px;
+  }
+}
+
+/* Mobile aur chhota tablet (768px): sab kuch ek column mein stack */
+@media (max-width: 768px) {
+  .cs-section {
+    padding: 0;
+  }
+
+  .cs-main-title {
+    font-size: 24px;
+    margin-bottom: 0px;
+    padding: 40px 0;
+    line-height: 26.1px;
+  }
+
+  /* Row 1: image upar, content neeche (DOM order se) */
+  .cs-row-1 {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    margin-bottom: 40px;
+  }
+  .cs-section img{
+    width:612px;
+    margin:auto;
+  }
+
+  /* Row 2: title, image, content (grid areas ka order) */
+  .cs-row-2 {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "title"
+      "image"
+      "content";
+    gap: 50px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    
+  }
+
+  .cs-heading {
+    font-size: 24px;
+    text-align:center;
+    margin-bottom:0;
+    line-height: 26.4px;
+  }
+}
+
+/* Small mobile (480px) */
+@media (max-width: 480px) {
+  .cs-main-title {
+    font-size: 26px;
+    line-height: 1.2;
+    padding: 40px 20px;
+    margin: 0;
+  }
+
+  .cs-heading {
+    font-size: 26px;
+    line-height: 31.2px;
+  }
+
+  .cs-content p {
+    font-size: 18px;
+  }
+}
+
+/* ============================================================
+   CORTISONE / TRIPLE METHOD SECTION END
    ============================================================ */
