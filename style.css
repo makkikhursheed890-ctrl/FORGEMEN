@@ -1,14 +1,155 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+
+/* ============================================================
+   HEADER START
+   ============================================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-body{
-    min-height: 100%;
-    background-color: rgba(255, 255, 255, 1);
-    font-family: Arial, sans-serif;
-    font-size: 14px;
-    line-height: 20px;
-    color: rgba(51, 51, 51, 1);
-    margin: 0;
+
+body {
+  min-height: 100%;
+  background-color: rgba(255, 255, 255, 1);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  color: rgba(51, 51, 51, 1);
+  margin: 0;
 }
+
+@font-face {
+  font-family: "BrandonText";
+  src: url("https://secure.try-forge.com/HvDTrial_BrandonText-Bold.woff")
+    format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SofiaPro";
+  src: url("https://secure.try-forge.com/SofiaPro-Bold.otf")
+    format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SofiaPro";
+  src: url("https://secure.try-forge.com/SofiaPro-Light.otf")
+    format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Main Header */
+.site-header {
+  width: 100%;
+  gap: 19px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top Promo Bar */
+.top-bar {
+  background-color: rgb(164 91 44);
+  display: flex;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  padding: 9px 16px;
+  line-height: 18.8px;
+  font-size: 16px;
+  letter-spacing: 0.078em;
+  align-items: center;
+  min-height: 50px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+/* Center Logo */
+.logo-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+}
+
+.logo-area img {
+  width: 9.368rem;
+  height: auto;
+  max-width: 9.368rem;
+}
+
+.logo {
+  text-decoration: none;
+  font-family: "Impact", "Arial Narrow Bold", sans-serif;
+  font-size: 40px;
+  letter-spacing: 1px;
+  color: #1b2631;
+  height: 37.52px;
+  line-height: 1;
+}
+
+.logo-bold {
+  font-weight: 900;
+}
+
+.logo-light {
+  font-weight: 300;
+  font-family: "Arial Narrow", Arial, sans-serif;
+}
+
+/* Bottom Sale Bar */
+.sale-bar {
+  background-color: #1b2631;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 9px 16px;
+  line-height: 20.8px;
+  min-height: 60px;
+  font-size: 16px;
+  letter-spacing: 0.078rem;
+  text-transform: uppercase;
+}
+
+/* ===== Responsive ===== */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .logo {
+    font-size: 32px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .top-bar {
+    min-height: 36.8px;
+  }
+
+  .logo {
+    font-size: 26px;
+  }
+
+  .sale-bar {
+    min-height: 40px;
+  }
+}
+
+/* iPad */
+@media screen and (max-width: 991px) {
+  .sale-bar {
+    min-height: 52.8px;
+  }
+}
+
+/* ============================================================
+   HEADER END
+   ============================================================ */
