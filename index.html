@@ -2,43 +2,146 @@
 <html lang="en">
 
 <head>
+    <!-- Character encoding: Urdu/Hindi/English text sahi dikhe -->
     <meta charset="UTF-8">
+
+    <!-- Mobile responsive ke liye viewport setting -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser tab ka title -->
     <title>FORGEMEN</title>
+
+    <!-- Main CSS file (header + hero styles + media queries) -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Browser tab ka favicon (CheckoutChamp se) -->
     <link
         href="https://assets.checkoutchamp.com/Funnel/assets/favicons/3a243ff5-e680-4137-92fa-b4a709a69ecb/favicon.ico?versionId=4yg8XMYazFiWF6IhW0xo1vJm8BsFBZcb"
         rel="shortcut icon">
 </head>
 
 <body>
+
+    <!-- ============================================================
+         HEADER START
+         Top promo bar + center logo + bottom sale bar
+         ============================================================ -->
     <header class="site-header">
-    <!-- Top Promo Bar -->
-    <div class="top-bar">
-      UP TO 50% OFF + FREE SHIPPING
-    </div>
 
-    <!-- Center Logo -->
-    <div class="logo-area">
-      <a href="#" class="logo">
-       <img src="images/1769595341000_FORGEMEN.png" alt="logo">
-      </a>
-    </div>
+        <!-- Top Promo Bar: discount offer text -->
+        <div class="top-bar">
+            UP TO 50% OFF + FREE SHIPPING
+        </div>
 
-    <!-- Bottom Sale Bar -->
-    <div class="sale-bar">
-      <span>🔥 FATHER'S DAY SALE</span>
-    </div>
-  </header>
+        <!-- Center Logo: ForgeMen logo, click karne par home link -->
+        <div class="logo-area">
+            <a href="#" class="logo">
+                <img src="images/1769595341000_FORGEMEN.png" alt="ForgeMen logo">
+            </a>
+        </div>
+
+        <!-- Bottom Sale Bar: seasonal sale ka banner -->
+        <div class="sale-bar">
+            <span>🔥 FATHER'S DAY SALE</span>
+        </div>
+
+    </header>
+    <!-- ============================================================
+         HEADER END
+         ============================================================ -->
 
 
+    <!-- ============================================================
+         HERO SECTION START
+         Left: heading, subtitle, benefits, CTA, shipping, media logos
+         Right: product image
+         ============================================================ -->
+    <section class="hero">
+        <div class="hero-container">
+
+            <!-- LEFT SIDE: Main content (desktop par left, mobile par neeche) -->
+            <div class="hero-content">
+
+                <!-- Main Heading (H1): page ka sab se bada heading -->
+                <h1>
+                    Avoid Knee Replacement Surgery With Just
+                    <span class="highlight">2 Capsules Per Day…</span>
+                </h1>
+
+                <!-- Subtitle: heading ke neeche chhota description -->
+                <p class="hero-subtitle">
+                    This Breakthrough Organ Supplement Restocks Your Joint's "Repair Shop"
+                    And Rebuilds The Cartilage That's Been Quietly Grinding Away Since 35 - From Home
+                </p>
+
+                <!-- Benefits List: green tick ke saath 4 fayde -->
+                <ul class="benefits">
+                    <li>
+                        <span class="check">✓</span>
+                        <p><strong>Stops The Morning Stiffness</strong> That Takes 20 Minutes To Walk Off</p>
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        <p><strong>Restocks The Raw Materials</strong> Your Cartilage Is Literally Built From</p>
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        <p><strong>Reverses The Grinding, Cracking &amp; "Rusted Hinge"</strong> Joints</p>
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        <p><strong>Gives You Back The Stairs, Squats &amp; Movement</strong> Joint Pain Is Quietly Stealing From You</p>
+                    </li>
+                </ul>
+
+                <!-- Wrapper: CTA button, shipping badge, note aur media logos ko group karta hai -->
+                <div>
+
+                    <!-- CTA Button: main action button (click par link) -->
+                    <a href="#" class="cta-btn">GET 52% OFF TODAY ONLY! →</a>
+
+                    <!-- Shipping Badge: US flag + free shipping message -->
+                    <div class="shipping-badge">
+                        <img src="images/1779188070024_1713270034950_3.jpg.png" alt="US flag" class="flag-icon">
+                        <span>FREE Shipping From US Warehouse!</span>
+                    </div>
+
+                    <!-- Note: Amazon/eBay par available nahi hai -->
+                    <p class="note">
+                        <u>NOTE:</u> <span class="green">Not Available on Amazon or eBay</span>
+                    </p>
+
+                    <!-- As Seen On: media logos ka section -->
+                    <div class="as-seen">
+                        <p class="as-seen-title">AS SEEN ON</p>
+
+                        <!-- Media logos: jin publications par product dikhaya gaya -->
+                        <div class="media-logos">
+                            <img src="images/1779190226838_Frame_1948755453.png" alt="OK! Magazine logo">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <!-- END LEFT SIDE -->
 
 
+            <!-- RIGHT SIDE: Product image (desktop par right, mobile par upar) -->
+            <div class="hero-image">
+                <img src="images/1780053221375_joing_1.png" alt="Man holding ForgeMen Beef Organ Complex supplement pack with glowing knee joint illustration">
+            </div>
+            <!-- END RIGHT SIDE -->
+
+        </div>
+    </section>
+    <!-- ============================================================
+         HERO SECTION END
+         ============================================================ -->
 
 
-
-
+    <!-- JavaScript file: page ke interactive features ke liye -->
     <script src="script.js"></script>
+
 </body>
 
 </html>

@@ -1,4 +1,3 @@
-
 /* ============================================================
    HEADER START
    ============================================================ */
@@ -30,8 +29,7 @@ body {
 
 @font-face {
   font-family: "SofiaPro";
-  src: url("https://secure.try-forge.com/SofiaPro-Bold.otf")
-    format("opentype");
+  src: url("https://secure.try-forge.com/SofiaPro-Bold.otf") format("opentype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -39,8 +37,7 @@ body {
 
 @font-face {
   font-family: "SofiaPro";
-  src: url("https://secure.try-forge.com/SofiaPro-Light.otf")
-    format("opentype");
+  src: url("https://secure.try-forge.com/SofiaPro-Light.otf") format("opentype");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -119,16 +116,237 @@ body {
   text-transform: uppercase;
 }
 
-/* ===== Responsive ===== */
+/* ============================================================
+   HEADER END
+   ============================================================ */
 
-/* Tablet */
+/* ===== Hero Section ===== */
+.hero {
+  padding: 24px 0px;
+}
+
+.hero-container {
+  max-width: 1260px;
+  margin: 0 auto;
+  display: flex;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+/* Desktop: content left, image right */
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+  gap: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-image {
+  flex: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #111;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* ===== Heading ===== */
+.hero h1 {
+  font-size: 42px;
+  line-height: 1.05;
+  text-transform: capitalize;
+  margin: 0;
+}
+
+.highlight {
+  color: #a0552a;
+}
+
+.hero-subtitle {
+  font-size: 26px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ===== Benefits ===== */
+.benefits {
+  list-style: none;
+}
+
+.benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.benefits p {
+  font-size: 19px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.check {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #2e8b57;
+  color: #fff;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 3px;
+}
+
+/* ===== CTA Button ===== */
+.cta-btn {
+  display: flex;
+  max-width: 478px;
+  padding: 20px;
+  background: #f2cc66;
+  border: 2px solid rgba(235, 189, 76, 1);
+  border-radius: 5px;
+  min-height: 70px;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: #111;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 0.8px;
+  box-shadow: 0px 4px 7px 1px rgba(0, 0, 0, 0.19);
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: rgb(234 185 70);
+}
+
+/* ===== Shipping Badge ===== */
+.shipping-badge {
+  max-width: 478px;
+  min-height: 48px;
+  margin-top: 11px;
+  padding: 0 10px;
+  background: #fdf6e3;
+  border: 1px solid rgba(197, 199, 210, 1);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #d9342b;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.flag-icon {
+  width: 35px;
+  height: auto;
+}
+
+/* ===== Note ===== */
+.note {
+  margin-top: 10px;
+  margin-bottom: 16px;
+  font-size: 18px;
+  line-height: 26.1px;
+  text-align: center;
+  max-width: 478px;
+  font-weight: 400;
+}
+
+.green {
+  color: #22a33a;
+  font-weight: 700;
+}
+
+/* ===== As Seen On ===== */
+.as-seen {
+  margin-top: 24px;
+  text-align: center;
+  max-width: 478px;
+}
+
+.as-seen-title {
+  font-size: 16px;
+  color: rgb(168 168 168);
+  font-weight: 500;
+  line-height: 26.09px;
+  letter-spacing: 1.28px;
+  margin-bottom: 10px;
+}
+
+.media-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.media-logos img {
+  width: auto;
+  opacity: 0.6;
+  filter: grayscale(100%);
+}
+
+/* ============================================================
+   RESPONSIVE (ALL MEDIA QUERIES)
+   ============================================================ */
+
+/* ----- max-width queries (bade se chhote) ----- */
+
+/* Tablet (992px) */
+@media (max-width: 992px) {
+  .hero-container {
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  .hero-image {
+    order: -1;
+    width: 100%;
+    margin-bottom: 20px;
+    max-width: 610px;
+  }
+
+  .sale-bar {
+    min-height: 52.8px;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .hero-subtitle {
+    font-size: 20px;
+  }
+
+  .hero-content {
+    gap: 0;
+  }
+
+  .benefits p {
+    font-size: 18px;
+  }
+}
+
+/* Tablet (768px) */
 @media (max-width: 768px) {
   .logo {
     font-size: 32px;
   }
 }
 
-/* Mobile */
+/* Mobile (480px) */
 @media (max-width: 480px) {
   .top-bar {
     min-height: 36.8px;
@@ -139,17 +357,94 @@ body {
   }
 
   .sale-bar {
-    min-height: 40px;
+    min-height: 40px !important;
+  }
+
+  .hero {
+    padding: 24px 0px;
+  }
+
+  .hero-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero-image {
+    order: -1;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    width: 100%;
+    display: flex;
+    gap: 0;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 24px;
+  }
+
+  .benefits {
+    text-align: left;
+    width: 100%;
+    max-width: 480px;
+  }
+
+  .benefits p {
+    font-size: 16px;
+    line-height: 22.4px;
+  }
+
+  .cta-btn {
+    width: 100%;
+    font-size: 18px;
+    padding: 16px;
+    line-height: 18px;
+  }
+
+  .note,
+  .as-seen {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .benefits li {
+    margin-bottom: 12px;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .media-logos img {
+    height: 30.32px;
   }
 }
 
-/* iPad */
-@media screen and (max-width: 991px) {
+/* ----- min-width queries (chhote se bade) ----- */
+
+/* Desktop (991px) */
+@media screen and (min-width: 991px) {
   .sale-bar {
     min-height: 52.8px;
   }
 }
 
-/* ============================================================
-   HEADER END
-   ============================================================ */
+/* Desktop (1024px) */
+@media screen and (min-width: 1024px) {
+  .sale-bar {
+    min-height: 60px;
+  }
+}
