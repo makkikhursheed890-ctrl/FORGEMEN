@@ -1,5 +1,5 @@
 /* ============================================================
-   HEADER START
+   GLOBAL RESET + BASE
    ============================================================ */
 
 * {
@@ -16,6 +16,15 @@ body {
   line-height: 20px;
   color: rgba(51, 51, 51, 1);
   margin: 0;
+}
+/* Smooth scroll for all in-page anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scroll ke baad target sticky/header ke neeche na chhupe */
+#offer {
+  scroll-margin-top: 20px;
 }
 
 @font-face {
@@ -43,7 +52,20 @@ body {
   font-display: swap;
 }
 
-/* Main Header */
+/* Common highlight (brown) color */
+.highlight {
+  color: #a45b2c;
+}
+
+/* Orange bold labels (Day 1:, Week 1:, etc.) */
+.accent {
+  color: #a45b2c;
+}
+
+/* ============================================================
+   HEADER START
+   ============================================================ */
+
 .site-header {
   width: 100%;
   gap: 19px;
@@ -120,7 +142,11 @@ body {
    HEADER END
    ============================================================ */
 
-/* ===== Hero Section ===== */
+
+/* ============================================================
+   HERO SECTION START
+   ============================================================ */
+
 .hero {
   padding: 24px 0px;
 }
@@ -155,16 +181,11 @@ body {
   object-fit: cover;
 }
 
-/* ===== Heading ===== */
 .hero h1 {
   font-size: 42px;
   line-height: 1.05;
   text-transform: capitalize;
   margin: 0;
-}
-
-.highlight {
-  color: #a0552a;
 }
 
 .hero-subtitle {
@@ -173,7 +194,7 @@ body {
   margin: 0;
 }
 
-/* ===== Benefits ===== */
+/* Benefits */
 .benefits {
   list-style: none;
 }
@@ -205,7 +226,7 @@ body {
   margin-top: 3px;
 }
 
-/* ===== CTA Button ===== */
+/* CTA Button (hero + reusable) */
 .cta-btn {
   display: flex;
   max-width: 478px;
@@ -229,7 +250,7 @@ body {
   background-color: rgb(234 185 70);
 }
 
-/* ===== Shipping Badge ===== */
+/* Shipping Badge */
 .shipping-badge {
   max-width: 478px;
   min-height: 48px;
@@ -252,7 +273,7 @@ body {
   height: auto;
 }
 
-/* ===== Note ===== */
+/* Note */
 .note {
   margin-top: 10px;
   margin-bottom: 16px;
@@ -268,7 +289,7 @@ body {
   font-weight: 700;
 }
 
-/* ===== As Seen On ===== */
+/* As Seen On */
 .as-seen {
   margin-top: 24px;
   text-align: center;
@@ -298,13 +319,7 @@ body {
   filter: grayscale(100%);
 }
 
-/* ============================================================
-   RESPONSIVE (ALL MEDIA QUERIES)
-   ============================================================ */
-
-/* ----- max-width queries (bade se chhote) ----- */
-
-/* Tablet (992px) */
+/* Hero responsive: Tablet 992px */
 @media (max-width: 992px) {
   .hero-container {
     gap: 20px;
@@ -339,14 +354,14 @@ body {
   }
 }
 
-/* Tablet (768px) */
+/* Tablet 768px */
 @media (max-width: 768px) {
   .logo {
     font-size: 32px;
   }
 }
 
-/* Mobile (480px) */
+/* Mobile 480px */
 @media (max-width: 480px) {
   .top-bar {
     min-height: 36.8px;
@@ -424,25 +439,19 @@ body {
     margin-bottom: 12px;
   }
 
-  .hero h1 {
-    font-size: 24px;
-  }
-
   .media-logos img {
     height: 30.32px;
   }
 }
 
-/* ----- min-width queries (chhote se bade) ----- */
-
-/* Desktop (991px) */
+/* Desktop 991px */
 @media screen and (min-width: 991px) {
   .sale-bar {
     min-height: 52.8px;
   }
 }
 
-/* Desktop (1024px) */
+/* Desktop 1024px */
 @media screen and (min-width: 1024px) {
   .sale-bar {
     min-height: 60px;
@@ -450,17 +459,20 @@ body {
 }
 
 /* ============================================================
+   HERO SECTION END
+   ============================================================ */
+
+
+/* ============================================================
    TRUST BADGES SECTION START
    ============================================================ */
 
-/* Section ka background aur spacing */
 .trust-section {
   background-color: #f5f0e8;
   font-family: SofiaPro, Arial, sans-serif;
   padding: 56px 0px;
 }
 
-/* Container: content ko center mein rakhta hai */
 .trust-container {
   margin: 0 auto;
   display: flex;
@@ -469,7 +481,6 @@ body {
   gap: 20px;
 }
 
-/* Har item (icon + text) ka wrapper */
 .trust-item {
   max-width: 420px;
   display: flex;
@@ -478,7 +489,6 @@ body {
   padding: 0 10px;
 }
 
-/* Badge icon ka size */
 .trust-icon {
   flex-shrink: 0;
   width: 150px;
@@ -498,7 +508,6 @@ body {
   gap: 10px;
 }
 
-/* Heading aur paragraph ka style */
 .trust-text h3 {
   font-size: 18px;
   font-weight: bold;
@@ -514,13 +523,7 @@ body {
   margin: 0;
 }
 
-/* ============================================================
-   RESPONSIVE (ALL MEDIA QUERIES)
-   ============================================================ */
-
-/* ----- max-width queries (bade se chhote) ----- */
-
-/* Tablet aur mobile (1024px tak): structure stack hota hai, har item ke neeche border */
+/* Tablet aur mobile (1024px tak): stack, har item ke neeche border */
 @media (max-width: 1024px) {
   .trust-section {
     padding: 40px 0px;
@@ -538,7 +541,6 @@ body {
     max-width: 100%;
   }
 
-  /* Aakhri item ke neeche border nahi */
   .trust-item:last-child {
     padding: 0 10px;
     border-bottom: none;
@@ -550,7 +552,7 @@ body {
   }
 }
 
-/* Mobile (480px): chhote font aur icon */
+/* Mobile 480px */
 @media (max-width: 480px) {
   .trust-section {
     padding: 24px 0px;
@@ -584,11 +586,11 @@ body {
    TRUST BADGES SECTION END
    ============================================================ */
 
+
 /* ============================================================
-   CORTISONE / TRIPLE METHOD SECTION START
+   CORTISONE / TRIPLE METHOD SECTION START (.cs-section)
    ============================================================ */
 
-/* Section ka background aur spacing */
 .cs-section {
   background-color: #fff;
   padding: 40px 0;
@@ -598,13 +600,12 @@ body {
   border-radius: 14px;
 }
 
-/* Container: content ko center mein rakhta hai */
 .cs-container {
   max-width: 1260px;
   margin: 0 auto;
 }
 
-/* Top main heading: poori width mein center */
+/* Top main heading */
 .cs-main-title {
   font-size: 44px;
   line-height: 48.4px;
@@ -614,12 +615,7 @@ body {
   padding-bottom: 40px;
 }
 
-/* Highlight text ka brown color */
-.highlight {
-  color: #a45b2c;
-}
-
-/* Har section heading ka common style */
+/* Section heading */
 .cs-heading {
   font-size: 44px;
   line-height: 48.4px;
@@ -628,7 +624,16 @@ body {
   margin-bottom: 24px;
 }
 
-/* Paragraph ka style */
+/* "Fast." style subheading */
+.cs-subheading {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #a45b2c;
+  margin-bottom: 24px;
+}
+
+/* Paragraph */
 .cs-content p {
   font-size: 20px;
   line-height: 32px;
@@ -636,33 +641,29 @@ body {
   margin-bottom: 24px;
 }
 
+.cs-row-1 .cs-content p:last-of-type,
 .cs-row-2 .cs-content p:last-of-type {
   margin-bottom: 0;
 }
 
-.cs-row-1 .cs-content p:last-of-type {
-  margin-bottom: 0;
-}
-
-/* Image ko container ke andar fit karta hai */
+/* Image fit */
 .cs-image img {
   width: 100%;
   height: auto;
   display: block;
 }
 
-/* ----- ROW 1: desktop par 2 columns (image left, content right) ----- */
+/* ----- ROW 1: desktop 2 columns (image left, content right) ----- */
 .cs-row-1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 50px;
   align-items: center;
-  margin-bottom: 60px;
+  margin-bottom: 0px;
   padding: 0 20px;
 }
 
-/* ----- ROW 2: desktop par grid areas ----- */
-/* Title aur content left column mein, image right column mein */
+/* ----- ROW 2: desktop grid areas (title+content left, image right) ----- */
 .cs-row-2 {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -686,13 +687,7 @@ body {
   grid-area: content;
 }
 
-/* ============================================================
-   RESPONSIVE (ALL MEDIA QUERIES)
-   ============================================================ */
-
-/* ----- max-width queries (bade se chhote) ----- */
-
-/* Tablet (992px): gap 50px */
+/* Tablet 992px */
 @media (max-width: 992px) {
   .cs-main-title {
     font-size: 32px;
@@ -705,10 +700,11 @@ body {
   .cs-row-1,
   .cs-row-2 {
     gap: 50px;
+    margin-bottom: 0;
   }
 }
 
-/* Mobile aur chhota tablet (768px): sab kuch ek column mein stack, gap 24px */
+/* Mobile 768px: sab ek column mein */
 @media (max-width: 768px) {
   .cs-section {
     padding: 40px 0;
@@ -721,11 +717,10 @@ body {
     line-height: 26.1px;
   }
 
-  /* Row 1: image upar, content neeche (DOM order se) */
   .cs-row-1 {
     grid-template-columns: 1fr;
     gap: 24px;
-    margin-bottom: 40px;
+    margin-bottom: 0px;
   }
 
   .cs-section img {
@@ -733,7 +728,6 @@ body {
     margin: auto;
   }
 
-  /* Row 2: title, image, content (grid areas ka order) */
   .cs-row-2 {
     grid-template-columns: 1fr;
     grid-template-areas:
@@ -750,12 +744,16 @@ body {
     line-height: 26.4px;
   }
 
+  .cs-subheading {
+    font-size: 20px;
+  }
+
   .cs-section-bg {
     padding-top: 40px;
   }
 }
 
-/* Small mobile (480px) */
+/* Small mobile 480px */
 @media (max-width: 480px) {
   .cs-main-title {
     font-size: 26px;
@@ -777,7 +775,8 @@ body {
     width: 335px;
     margin: auto;
   }
-    .cs-section-bg .cs-row-1,
+
+  .cs-section-bg .cs-row-1,
   .cs-section-bg .cs-row-2 {
     grid-template-columns: 1fr;
     grid-template-areas:
@@ -789,13 +788,17 @@ body {
 }
 
 /* ============================================================
+   CORTISONE / TRIPLE METHOD SECTION END
+   ============================================================ */
+
+
+/* ============================================================
    ALL THREE / PHYSICIAN SECTION (.cs-section-bg)
-   Layout rules sirf is section ke andar scope hain, taake
-   upar wale section ka layout na badle.
+   Layout rules sirf is section ke andar scope hain
    ============================================================ */
 
 .cs-section-bg {
-  background-color: #f5f0e8; /* yahan apna color likhein */
+  background-color: #f5f0e8;
 }
 
 /* Desktop: Row 1 - image left (2 rows span), heading upar right, content neeche right */
@@ -832,7 +835,7 @@ body {
   grid-area: content;
 }
 
-/* Mobile: heading, image, content (DOM order), gap 24px */
+/* Mobile 768px: heading, image, content (DOM order) */
 @media (max-width: 768px) {
   .cs-section-bg .cs-row-1,
   .cs-section-bg .cs-row-2 {
@@ -843,8 +846,55 @@ body {
       "content";
     gap: 50px;
   }
+  .section-cta{
+    align-items: start !important;
+  }
 }
 
 /* ============================================================
-   CORTISONE / TRIPLE METHOD SECTION END
+   ALL THREE / PHYSICIAN SECTION END
    ============================================================ */
+
+
+/* ============================================================
+   CTA WRAPPER (How Fast section ke neeche, hero button jaisa)
+   Ye .cs-section img / .cs-content p rules se alag hai
+   ============================================================ */
+
+.section-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  padding: 0 20px;
+}
+
+.section-cta .cta-btn {
+  width: 100%;
+  max-width: 478px;
+}
+
+.section-cta .shipping-badge {
+  width: 100%;
+  max-width: 478px;
+}
+
+.section-cta .flag-icon {
+  width: 35px;
+  border-radius: 0;
+}
+
+.section-cta .note {
+  width: 100%;
+  max-width: 478px;
+  margin: 10px 0 16px;
+  font-size: 18px;
+  line-height: 26.1px;
+  text-align: center;
+  color: rgba(51, 51, 51, 1);
+}
+
+.section-cta .green {
+  color: #22a33a;
+  font-weight: 700;
+}
