@@ -17,12 +17,11 @@ body {
   color: rgba(51, 51, 51, 1);
   margin: 0;
 }
-/* Smooth scroll for all in-page anchor links */
+
 html {
   scroll-behavior: smooth;
 }
 
-/* Scroll ke baad target sticky/header ke neeche na chhupe */
 #offer {
   scroll-margin-top: 20px;
 }
@@ -52,18 +51,16 @@ html {
   font-display: swap;
 }
 
-/* Common highlight (brown) color */
 .highlight {
   color: #a45b2c;
 }
 
-/* Orange bold labels (Day 1:, Week 1:, etc.) */
 .accent {
   color: #a45b2c;
 }
 
 /* ============================================================
-   HEADER START
+   HEADER
    ============================================================ */
 
 .site-header {
@@ -73,7 +70,6 @@ html {
   flex-direction: column;
 }
 
-/* Top Promo Bar */
 .top-bar {
   background-color: rgb(164 91 44);
   display: flex;
@@ -90,7 +86,6 @@ html {
   text-transform: uppercase;
 }
 
-/* Center Logo */
 .logo-area {
   display: flex;
   justify-content: center;
@@ -114,16 +109,6 @@ html {
   line-height: 1;
 }
 
-.logo-bold {
-  font-weight: 900;
-}
-
-.logo-light {
-  font-weight: 300;
-  font-family: "Arial Narrow", Arial, sans-serif;
-}
-
-/* Bottom Sale Bar */
 .sale-bar {
   background-color: #1b2631;
   color: #fff;
@@ -139,12 +124,7 @@ html {
 }
 
 /* ============================================================
-   HEADER END
-   ============================================================ */
-
-
-/* ============================================================
-   HERO SECTION START
+   HERO
    ============================================================ */
 
 .hero {
@@ -159,7 +139,6 @@ html {
   gap: 20px;
 }
 
-/* Desktop: content left, image right */
 .hero-content {
   flex: 1;
   max-width: 600px;
@@ -170,14 +149,13 @@ html {
 
 .hero-image {
   flex: 1;
-  border-radius: 12px;
   overflow: hidden;
-  background: #111;
 }
 
 .hero-image img {
   width: 100%;
   height: auto;
+  border-radius: 12px;
   object-fit: cover;
 }
 
@@ -194,7 +172,6 @@ html {
   margin: 0;
 }
 
-/* Benefits */
 .benefits {
   list-style: none;
 }
@@ -226,7 +203,6 @@ html {
   margin-top: 3px;
 }
 
-/* CTA Button (hero + reusable) */
 .cta-btn {
   display: flex;
   max-width: 478px;
@@ -250,7 +226,6 @@ html {
   background-color: rgb(234 185 70);
 }
 
-/* Shipping Badge */
 .shipping-badge {
   max-width: 478px;
   min-height: 48px;
@@ -273,7 +248,6 @@ html {
   height: auto;
 }
 
-/* Note */
 .note {
   margin-top: 10px;
   margin-bottom: 16px;
@@ -289,7 +263,6 @@ html {
   font-weight: 700;
 }
 
-/* As Seen On */
 .as-seen {
   margin-top: 24px;
   text-align: center;
@@ -305,21 +278,12 @@ html {
   margin-bottom: 10px;
 }
 
-.media-logos {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
 .media-logos img {
   width: auto;
   opacity: 0.6;
   filter: grayscale(100%);
 }
 
-/* Hero responsive: Tablet 992px */
 @media (max-width: 992px) {
   .hero-container {
     gap: 20px;
@@ -354,14 +318,12 @@ html {
   }
 }
 
-/* Tablet 768px */
 @media (max-width: 768px) {
   .logo {
     font-size: 32px;
   }
 }
 
-/* Mobile 480px */
 @media (max-width: 480px) {
   .top-bar {
     min-height: 36.8px;
@@ -444,14 +406,12 @@ html {
   }
 }
 
-/* Desktop 991px */
 @media screen and (min-width: 991px) {
   .sale-bar {
     min-height: 52.8px;
   }
 }
 
-/* Desktop 1024px */
 @media screen and (min-width: 1024px) {
   .sale-bar {
     min-height: 60px;
@@ -459,12 +419,7 @@ html {
 }
 
 /* ============================================================
-   HERO SECTION END
-   ============================================================ */
-
-
-/* ============================================================
-   TRUST BADGES SECTION START
+   TRUST BADGES
    ============================================================ */
 
 .trust-section {
@@ -523,7 +478,6 @@ html {
   margin: 0;
 }
 
-/* Tablet aur mobile (1024px tak): stack, har item ke neeche border */
 @media (max-width: 1024px) {
   .trust-section {
     padding: 40px 0px;
@@ -552,7 +506,6 @@ html {
   }
 }
 
-/* Mobile 480px */
 @media (max-width: 480px) {
   .trust-section {
     padding: 24px 0px;
@@ -583,12 +536,7 @@ html {
 }
 
 /* ============================================================
-   TRUST BADGES SECTION END
-   ============================================================ */
-
-
-/* ============================================================
-   CORTISONE / TRIPLE METHOD SECTION START (.cs-section)
+   CS SECTIONS
    ============================================================ */
 
 .cs-section {
@@ -596,18 +544,20 @@ html {
   padding: 40px 0;
 }
 
-.cs-section img {
-  border-radius: 14px;
+.cs-section-bg {
+  background-color: #f5f0e8;
 }
 
 .cs-container {
   max-width: 1260px;
   margin: 0 auto;
+  padding: 0 20px;
 }
 
-/* Top main heading */
 .cs-main-title {
   font-size: 44px;
+  max-width: 1260px;
+  margin: 0 auto;
   line-height: 48.4px;
   font-weight: 700;
   text-align: center;
@@ -615,7 +565,43 @@ html {
   padding-bottom: 40px;
 }
 
-/* Section heading */
+/* ===== Desktop layout ===== */
+.cs-flex {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "image title"
+    "image content";
+  column-gap: 50px;
+  row-gap: 0;
+  align-items: center;
+}
+
+.cs-flex-reverse {
+  grid-template-areas:
+    "title image"
+    "content image";
+}
+
+.cs-title {
+  grid-area: title;
+}
+
+.cs-image {
+  grid-area: image;
+}
+
+.cs-content {
+  grid-area: content;
+}
+
+.cs-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+}
+
 .cs-heading {
   font-size: 44px;
   line-height: 48.4px;
@@ -623,8 +609,10 @@ html {
   color: #2b2b2b;
   margin-bottom: 24px;
 }
+.media-logos{
+  height: 41px;
+}
 
-/* "Fast." style subheading */
 .cs-subheading {
   font-size: 28px;
   line-height: 1.2;
@@ -633,7 +621,6 @@ html {
   margin-bottom: 24px;
 }
 
-/* Paragraph */
 .cs-content p {
   font-size: 20px;
   line-height: 32px;
@@ -641,70 +628,28 @@ html {
   margin-bottom: 24px;
 }
 
-.cs-row-1 .cs-content p:last-of-type,
-.cs-row-2 .cs-content p:last-of-type {
+.cs-content p:last-of-type {
   margin-bottom: 0;
 }
 
-/* Image fit */
-.cs-image img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-/* ----- ROW 1: desktop 2 columns (image left, content right) ----- */
-.cs-row-1 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 50px;
-  align-items: center;
-  margin-bottom: 0px;
-  padding: 0 20px;
-}
-
-/* ----- ROW 2: desktop grid areas (title+content left, image right) ----- */
-.cs-row-2 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-areas:
-    "title image"
-    "content image";
-  gap: 0px 50px;
-  padding: 0 20px;
-  align-items: center;
-}
-
-.cs-row-2 .cs-title {
-  grid-area: title;
-}
-
-.cs-row-2 .cs-image {
-  grid-area: image;
-}
-
-.cs-row-2 .cs-content {
-  grid-area: content;
-}
-
-/* Tablet 992px */
+/* ===== Responsive ===== */
 @media (max-width: 992px) {
   .cs-main-title {
     font-size: 32px;
+    line-height: 1.2;
   }
 
   .cs-heading {
     font-size: 30px;
+    line-height: 1.2;
   }
 
-  .cs-row-1,
-  .cs-row-2 {
-    gap: 50px;
-    margin-bottom: 0;
+  .cs-flex,
+  .cs-flex-reverse {
+    column-gap: 30px;
   }
 }
 
-/* Mobile 768px: sab ek column mein */
 @media (max-width: 768px) {
   .cs-section {
     padding: 40px 0;
@@ -712,161 +657,79 @@ html {
 
   .cs-main-title {
     font-size: 24px;
-    margin-bottom: 0px;
-    padding-bottom: 40px;
-    line-height: 26.1px;
-  }
-
-  .cs-row-1 {
-    grid-template-columns: 1fr;
-    gap: 24px;
-    margin-bottom: 0px;
-  }
-
-  .cs-section img {
-    width: 612px;
-    margin: auto;
-  }
-
-  .cs-row-2 {
-    grid-template-columns: 1fr;
-    grid-template-areas:
-      "title"
-      "image"
-      "content";
-    gap: 24px;
-    padding-top: 40px;
+    line-height: 1.2;
+    padding-bottom: 30px;
   }
 
   .cs-heading {
     font-size: 24px;
-    margin-bottom: 0;
-    line-height: 26.4px;
+    line-height: 1.2;
+    margin-bottom: 16px;
   }
 
   .cs-subheading {
     font-size: 20px;
   }
 
-  .cs-section-bg {
-    padding-top: 40px;
+  .cs-content p {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  /* Mobile order: Title → Image → Content */
+  .cs-flex,
+  .cs-flex-reverse {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .cs-title {
+    order: 1;
+  }
+
+  .cs-image {
+    order: 2;
+    width: 100%;
+    max-width: 610px;
+    margin: 0 auto;
+  }
+
+  .cs-content {
+    order: 3;
+    width: 100%;
   }
 }
 
-/* Small mobile 480px */
 @media (max-width: 480px) {
   .cs-main-title {
     font-size: 26px;
     line-height: 1.2;
-    padding: 40px 20px;
-    margin: 0;
+    padding: 0 0 30px;
   }
 
   .cs-heading {
     font-size: 26px;
-    line-height: 31.2px;
+    line-height: 1.2;
   }
 
   .cs-content p {
     font-size: 18px;
   }
 
-  .cs-section img {
-    width: 335px;
-    margin: auto;
-  }
-
-  .cs-section-bg .cs-row-1,
-  .cs-section-bg .cs-row-2 {
-    grid-template-columns: 1fr;
-    grid-template-areas:
-      "title"
-      "image"
-      "content";
-    gap: 24px !important;
+  .cs-image {
+    max-width: 335px;
   }
 }
 
 /* ============================================================
-   CORTISONE / TRIPLE METHOD SECTION END
-   ============================================================ */
-
-
-/* ============================================================
-   ALL THREE / PHYSICIAN SECTION (.cs-section-bg)
-   Layout rules sirf is section ke andar scope hain
-   ============================================================ */
-
-.cs-section-bg {
-  background-color: #f5f0e8;
-}
-
-/* Desktop: Row 1 - image left (2 rows span), heading upar right, content neeche right */
-.cs-section-bg .cs-row-1 {
-  grid-template-columns: 1fr 1fr;
-  grid-template-areas:
-    "image title"
-    "image content";
-  column-gap: 50px;
-  row-gap: 0;
-  align-items: start;
-}
-
-/* Desktop: Row 2 - heading upar left, content neeche left, image right (2 rows span) */
-.cs-section-bg .cs-row-2 {
-  grid-template-columns: 1fr 1fr;
-  grid-template-areas:
-    "title image"
-    "content image";
-  column-gap: 50px;
-  row-gap: 0;
-  align-items: start;
-}
-
-.cs-section-bg .cs-title {
-  grid-area: title;
-}
-
-.cs-section-bg .cs-image {
-  grid-area: image;
-}
-
-.cs-section-bg .cs-content {
-  grid-area: content;
-}
-
-/* Mobile 768px: heading, image, content (DOM order) */
-@media (max-width: 768px) {
-  .cs-section-bg .cs-row-1,
-  .cs-section-bg .cs-row-2 {
-    grid-template-columns: 1fr;
-    grid-template-areas:
-      "title"
-      "image"
-      "content";
-    gap: 50px;
-  }
-  .section-cta{
-    align-items: start !important;
-  }
-}
-
-/* ============================================================
-   ALL THREE / PHYSICIAN SECTION END
-   ============================================================ */
-
-
-/* ============================================================
-   CTA WRAPPER (How Fast section ke neeche, hero button jaisa)
-   Ye .cs-section img / .cs-content p rules se alag hai
+   SECTION CTA
    ============================================================ */
 
 .section-cta {
   display: flex;
   flex-direction: column;
-  align-items: center;
   margin-top: 40px;
-  padding: 0 20px;
 }
 
 .section-cta .cta-btn {
@@ -897,4 +760,182 @@ html {
 .section-cta .green {
   color: #22a33a;
   font-weight: 700;
+}
+
+/* ============================================================
+   COMPARISON SECTION
+   ============================================================ */
+
+.compare-section {
+  background-color: rgb(245 241 232);
+  padding: 96px 0;
+}
+
+.compare-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.compare-main-title {
+  font-size: 44px;
+  line-height: 1.1;
+  font-weight: 700;
+  text-align: center;
+  color: #2b2b2b;
+  margin-bottom: 24px;
+}
+
+.compare-main-title .highlight {
+  color: #a45b2c;
+}
+
+.compare-subtitle {
+  font-size: 20px;
+  line-height: 1.6;
+  text-align: center;
+  color: #555;
+  margin: 0 auto 16px;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 60px;
+}
+
+.compare-col-title {
+ font-size: 30px;
+    text-align: center;
+    line-height:30px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    background: transparent;
+    padding: 10px;
+}
+
+.compare-item {
+  border-radius: 8px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 16px 20px;
+}
+
+.compare-item:last-child {
+  margin-bottom: 0;
+}
+
+.compare-icon {
+  flex-shrink: 0;
+  width: 41px;
+  height: 41px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 2px;
+}
+
+.compare-icon.check {
+  background-color: #2e8b57;
+}
+
+.compare-icon.cross {
+  background-color: #d9342b;
+}
+
+.compare-text h4 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 26.1px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.compare-col-left .compare-text h4 {
+  color:rgb(164 91 44);
+}
+
+.compare-col-right .compare-text h4 {
+  color: #d9342b;
+}
+
+.compare-text p {
+  font-size: 20px;
+  line-height: 1.55;
+  color: rgb(14 14 14);
+  margin: 0;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .compare-main-title {
+    font-size: 28px;
+  }
+
+  .compare-grid {
+    gap: 40px 30px;
+  }
+
+  .compare-col-title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .compare-section {
+    padding: 40px 0;
+  }
+
+  .compare-main-title {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  .compare-subtitle {
+    font-size: 16px;
+    margin-bottom: 36px;
+  }
+
+  .compare-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .compare-col-title {
+    font-size: 20px;
+    margin-bottom: 24px;
+  }
+
+  .compare-item {
+    margin-bottom: 22px;
+  }
+
+  .compare-text h4 {
+    font-size: 14px;
+  }
+
+  .compare-text p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .compare-main-title {
+    font-size: 22px;
+  }
+
+  .compare-subtitle {
+    font-size: 15px;
+  }
+
+  .compare-icon {
+    width: 24px;
+    height: 24px;
+    font-size: 12px;
+  }
 }
