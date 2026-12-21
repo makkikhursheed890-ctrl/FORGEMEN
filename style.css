@@ -1254,3 +1254,176 @@ html {
     line-height: 1.6;
   }
 }
+
+
+:root {
+  --brown: #a0522d;
+  --star: #f5a623;
+  --verify: rgb(204 121 0);
+  --badge: rgb(164 91 44);
+  --text: #111;
+}
+
+.proof {
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 96px 0px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+}
+
+.proof-cta {
+  max-width: 500px;
+  padding-top: 26px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.proof-title {
+  text-align: center;
+  color: var(--brown);
+  font-size: 44px;
+  line-height: 48.4px;
+  font-weight: 700;
+  margin: 0 0 24px;
+}
+
+.polaroids-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 20px 0 40px 0;
+}
+
+.review {
+  margin-bottom: 36px;
+}
+
+.review h3 {
+  color: var(--brown);
+  font-size: 34px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+
+.meta {
+  display: flex;
+  height: 26.09px;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.stars img {
+  height: 22px;
+  width: 120px;
+  object-fit: contain;
+}
+
+.verified {
+  color: var(--verify);
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.quote {
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 16px 0 26px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.avatar {
+  width: 76px;
+  height: 76px;
+  border: 2px solid rgba(164, 91, 44, 1);
+  border-radius: 1000px;
+  object-fit: cover;
+}
+
+.author strong {
+  display: block;
+  line-height: 26.1px;
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.badge {
+  color: var(--badge);
+  margin-bottom: 5px;
+  line-height: 26.1px !important;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+
+/* Tablet: 769px - 990px */
+
+@media (min-width: 767px) and (max-width: 990px) {
+
+  .proof {
+    padding: 40px 0px;
+  }
+
+  .quote {
+    width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+}
+
+
+/* Mobile: 768px and below */
+
+@media (max-width: 765px) {
+
+  .proof {
+    padding: 40px 20px;
+  }
+
+  .proof-title {
+    font-size: 26px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+  }
+
+  .review h3 {
+    font-size: 24px;
+  }
+
+  .stars {
+    font-size: 18px;
+  }
+
+  .verified {
+    font-size: 20px;
+  }
+
+  .badge {
+    font-size: 16px;
+  }
+
+  .meta {
+    height: 30px;
+  }
+
+  .quote {
+    width: 100%;
+    font-size: 18px;
+    margin: 16px 0 26px;
+  }
+
+  .author strong {
+    font-size: 16px;
+  }
+
+}
