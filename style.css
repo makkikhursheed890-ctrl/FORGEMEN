@@ -895,11 +895,11 @@ html {
     font-size: 30px !important;
     text-align: center !important;
   }
-  .compare-text h4{
+  .compare-text h4 {
     font-size: 22px !important;
   }
-  .compare-text p{
-    font-size: 20px ;
+  .compare-text p {
+    font-size: 20px;
   }
 }
 
@@ -953,127 +953,304 @@ html {
   }
 }
 
-
 /* Clinical Proof Section */
 
 .clinical-proof {
-    width: 100%;
-    background-color: rgb(25 40 47);
-    padding: 96px 0px;
+  width: 100%;
+  background-color: rgb(25 40 47);
+  padding: 96px 0px;
 }
 
 .clinical-proof__container {
-    max-width: 1260px;
-    width: 100%;
-    padding: 0 20px;
-    margin: 0 auto;
+  max-width: 1260px;
+  width: 100%;
+  padding: 0 20px;
+  margin: 0 auto;
 
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
 }
 
 /* Image */
 
 .clinical-proof__image {
   background-color: rgb(25 40 47);
-    width: 100%;
+  width: 100%;
 }
 
 .clinical-proof__image img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
 /* Content */
 
 .clinical-proof__content {
-    width: 100%;
-    color: white;
+  width: 100%;
+  color: white;
 }
 
 .clinical-proof__content h2 {
-    font-size: 44px;
-    line-height: 1.2;
-    font-weight: 700;
-    margin: 0 0 24px;
+  font-size: 44px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0 0 24px;
 }
 
 .clinical-proof__content h3 {
-    font-size: 22px;
-    line-height: 1.4;
-    font-weight: 700;
-    margin: 0 0 24px;
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 700;
+  margin: 0 0 24px;
 }
 
 .clinical-proof__content p {
-    font-size: 20px;
-    line-height: 1.8;
-    font-weight: 400;
-    margin: 0 0 16px;
+  font-size: 20px;
+  line-height: 1.8;
+  font-weight: 400;
+  margin: 0 0 16px;
 }
 
 /* Tablet */
 
 @media (max-width: 991px) {
+  .clinical-proof {
+    padding: 60px 24px;
+  }
 
-    .clinical-proof {
-        padding: 60px 24px;
-    }
+  .clinical-proof__container {
+    gap: 35px;
+  }
 
-    .clinical-proof__container {
-        gap: 35px;
-    }
+  .clinical-proof__content h2 {
+    font-size: 36px;
+  }
 
-    .clinical-proof__content h2 {
-        font-size: 36px;
-    }
+  .clinical-proof__content h3 {
+    font-size: 19px;
+  }
 
-    .clinical-proof__content h3 {
-        font-size: 19px;
-    }
-
-    .clinical-proof__content p {
-        font-size: 16px;
-        line-height: 1.7;
-    }
+  .clinical-proof__content p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
 }
 
 /* Mobile */
 
 @media (max-width: 767px) {
+  .clinical-proof {
+    padding: 24px 0px;
+  }
 
-    .clinical-proof {
-        padding: 24px 0px;
-    }
+  .clinical-proof__container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
 
-    .clinical-proof__container {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
+  .clinical-proof__image {
+    width: 100%;
+  }
 
-    .clinical-proof__image {
-        width: 100%;
-    }
+  .clinical-proof__content h2 {
+    font-size: 26px;
+    text-align: center;
+  }
 
-    .clinical-proof__content h2 {
-        font-size: 26px;
-        text-align: center;
-    }
+  .clinical-proof__content h3 {
+    font-size: 22px;
+    line-height: 1.45;
+  }
 
-    .clinical-proof__content h3 {
-        font-size: 22px;
-        line-height: 1.45;
-      
-    }
+  .clinical-proof__content p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+  }
+}
 
-    .clinical-proof__content p {
-        font-size: 16px;
-        line-height: 1.7;
-        margin-bottom: 18px;
-    }
+/* Pouch Section */
 
+.pouch-section {
+  width: 100%;
+  background-color: #f5f1e8;
+  padding: 40px 0px;
+}
+
+.pouch-container {
+  max-width: 1260px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Title */
+
+.pouch-title {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.pouch-title h2 {
+  color: #202b35;
+  font-size: 44px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Main Wrapper */
+
+.pouch-wrapper {
+  display: grid;
+  padding: 0 20px;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Product Image */
+
+.pouch-image {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.pouch-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Features */
+
+.pouch-features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pouch-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.pouch-icon {
+  width: 72px;
+  min-width: 72px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.pouch-icon img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.pouch-feature-content {
+  flex: 1;
+}
+
+.pouch-feature-content h3 {
+  color: #202b35;
+  font-size: 22px;
+  line-height: 26.1px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.pouch-feature-content p {
+  color: rgb(90 90 90);
+  font-size: 20px;
+  line-height: 1.7;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+  .pouch-title h2 {
+    font-size: 24px;
+  }
+
+  .pouch-wrapper {
+    gap: 50px;
+    grid-template-columns: 1fr;
+  }
+  .pouch-image {
+    max-width: 612px;
+    margin: auto;
+  }
+  .pouch-features {
+    max-width: 635px;
+    margin: auto;
+  }
+  .pouch-icon {
+    width: 48px;
+    min-width: 48px;
+  }
+
+  .pouch-feature-content h3 {
+    font-size: 18px;
+  }
+
+  .pouch-feature-content p {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .pouch-title {
+    margin-bottom: 22px;
+  }
+
+  .pouch-title h2 {
+    font-size: 26px;
+    padding: 0 20px;
+    margin-bottom: 24px;
+    line-height: 1.25;
+    text-align: center;
+  }
+
+  .pouch-wrapper {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .pouch-image {
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  .pouch-feature {
+    gap: 14px;
+  }
+
+  .pouch-icon {
+    width: 48px;
+    min-width: 48px;
+  }
+
+  .pouch-feature-content h3 {
+    font-size: 18px;
+    line-height: 1.35;
+    margin-bottom: 4px;
+  }
+
+  .pouch-feature-content p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
 }
