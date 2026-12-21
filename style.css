@@ -1255,7 +1255,6 @@ html {
   }
 }
 
-
 :root {
   --brown: #a0522d;
   --star: #f5a623;
@@ -1364,11 +1363,9 @@ html {
   font-size: 20px;
 }
 
-
 /* Tablet: 769px - 990px */
 
 @media (min-width: 767px) and (max-width: 990px) {
-
   .proof {
     padding: 40px 0px;
   }
@@ -1378,14 +1375,11 @@ html {
     margin-left: auto;
     margin-right: auto;
   }
-
 }
-
 
 /* Mobile: 768px and below */
 
 @media (max-width: 765px) {
-
   .proof {
     padding: 40px 20px;
   }
@@ -1425,5 +1419,309 @@ html {
   .author strong {
     font-size: 16px;
   }
+}
 
+.bonus-sec {
+  position: relative;
+  background: #1b2830;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 96px 0 0;
+}
+
+.bonus-title {
+  font-size: 44px;
+  font-weight: 700;
+  margin: 0 0 24px;
+  line-height: 1.2;
+}
+
+/* ===== DESKTOP ===== */
+.bonus-grid {
+  max-width: 1260px;
+  margin: 0 auto;
+  display: flex;
+  padding: 0 20px;
+  justify-content: space-around;
+  align-items: start;
+}
+
+.bonus-col {
+  max-width: 576px;
+}
+
+.bonus-card {
+  border: 8px solid rgba(164, 91, 44, 1);
+  border-radius: 25px;
+  overflow: hidden;
+  background: white;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.bonus-img {
+  width: 100%;
+  aspect-ratio: 550 / 550;
+  object-fit: cover;
+}
+
+.bonus-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bonus-head {
+  padding: 20px 10px;
+  background: rgb(164 91 44);
+}
+
+.bonus-label {
+  display: block;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 29.6px;
+  margin-bottom: 5px;
+}
+
+.bonus-br {
+  height: 30px !important;
+}
+
+.bonus-head h3 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 29.9px;
+}
+
+.bonus-head h3 small {
+  display: block;
+  font-size: 22px;
+}
+
+.bonus-price {
+  font-size: 44px;
+  line-height: 1.15;
+  margin: 30px 0;
+}
+
+.bonus-price s {
+  color: #fff;
+}
+
+.bonus-price span {
+  color: #b8672f;
+}
+
+.bonus-desc {
+  font-size: 20px;
+  line-height: 1.6;
+  max-width: 575px;
+  margin: 0 auto;
+}
+
+.bonus-note {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 26.09px;
+  margin: 48px 0 16px;
+}
+
+.bonus-cta {
+  font-size: 44px;
+  line-height: 1.25;
+  font-weight: 700;
+  max-width: 1210px;
+  margin: 0 auto 24px;
+  color: #fff;
+}
+
+/* Neeche wala triangle + white band (desktop) */
+.rectangle-wrapper {
+  width: 100%;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+}
+
+.rectangle-wrapper .rectangle {
+  display: flex;
+  justify-content: center;
+}
+
+.bonus-notch svg {
+  display: block;
+  width: 459px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Triangle ka rang section ke background se match kare */
+.bonus-notch path {
+  fill: #1b2830;
+}
+
+.bottom-img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* ===== TABLET (769px - 1024px): card design same, bas column mein ===== */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .bonus-sec {
+    padding: 70px 20px 0;
+  }
+
+  .bonus-title {
+    font-size: 36px;
+  }
+
+  .bonus-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding: 0 20px;
+  }
+
+  .bonus-col {
+    max-width: 576px;
+    width: 100%;
+  }
+
+  .bonus-price {
+    font-size: 36px;
+  }
+
+  .bonus-desc {
+    font-size: 18px;
+  }
+
+  .bonus-note {
+    font-size: 17px;
+  }
+
+  .bonus-cta {
+    font-size: 34px;
+  }
+
+}
+
+/* ===== MOBILE (max 768px) ===== */
+@media (max-width: 768px) {
+  .bonus-sec {
+    padding: 40px 20px 0;
+  }
+
+  .bonus-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .bonus-grid {
+    flex-direction: column;
+    gap: 50px;
+    padding: 0;
+  }
+
+  .bonus-col {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  /* Card ka border aur brown background hata do */
+  .bonus-card {
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    overflow: visible;
+    padding: 0;
+  }
+
+  /* Heading image ke upar */
+  .bonus-head {
+    order: -1;
+    background: transparent;
+    padding: 0 0 20px;
+    text-align: left;
+  }
+
+  .bonus-label {
+    color: #a0522d;
+    font-size: 22px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .bonus-br {
+    display: none;
+  }
+
+  .bonus-head h3 {
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.4;
+  }
+
+  .bonus-head h3 small {
+    font-size: 18px;
+    margin-top: 6px;
+  }
+
+  /* Cream frame, andar dark image */
+  .bonus-img {
+    width: 100%;
+    aspect-ratio: auto;
+    background: #f4efe6;
+    padding: 22px;
+    box-sizing: border-box;
+    border-radius: 0;
+    overflow: visible;
+  }
+
+  .bonus-img img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+
+  .bonus-price {
+    font-size: 30px;
+    margin: 22px 0 14px;
+    text-align: left;
+  }
+
+  .bonus-desc {
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 100%;
+    margin: 0;
+    text-align: left;
+  }
+
+  .bonus-note {
+    font-size: 17px;
+    margin: 50px 0 18px;
+  }
+
+  .bonus-cta {
+    font-size: 26px;
+    padding: 0;
+  }
+
+  /* Triangle mobile par screen ke hisaab se chhota ho */
+  .bonus-notch svg {
+   display: none;
+  }
+
+  .bottom-img {
+    width: 100%;
+  }
 }
