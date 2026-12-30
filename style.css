@@ -1610,7 +1610,6 @@ html {
   .bonus-cta {
     font-size: 34px;
   }
-
 }
 
 /* ===== MOBILE (max 768px) ===== */
@@ -1718,10 +1717,599 @@ html {
 
   /* Triangle mobile par screen ke hisaab se chhota ho */
   .bonus-notch svg {
-   display: none;
+    display: none;
   }
 
   .bottom-img {
     width: 100%;
+  }
+}
+
+.pricing-sec {
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 1280px;
+  margin: 50px auto auto;
+  padding: 0 20px;
+}
+
+.pricing-grid {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+/* Card */
+.plan {
+  background: #f5f0eb;
+  color: #1b2830;
+  text-align: center;
+  padding-bottom: 18px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.plan.featured {
+  background: #a0522d;
+  color: #fff;
+}
+
+/* Badge bar */
+.plan-badge {
+  height: 27px;
+  line-height: 27px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.plan-badge-green {
+  background: #3d7a50;
+}
+.plan-badge-dark {
+  background: #1b2830;
+}
+
+/* Desktop: units aur percentage pehle, phir image, phir price */
+.plan-top {
+  padding: 16px 10px ;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.plan-units {
+  flex: 0 0 100%;
+  margin: 0;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.plan-pct {
+  flex: 0 0 100%;
+  margin: 10px 0 0;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.plan-visual {
+  position: relative;
+  flex: 0 0 100%;
+  margin: 16px 0 0;
+}
+
+.plan-pouch {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.plan-info {
+  flex: 0 0 100%;
+}
+
+.plan-price {
+  margin: 18px 0 0;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1;
+  color: #a0522d;
+}
+
+.plan.featured .plan-price {
+  color: #fff;
+}
+
+.plan-price span {
+  font-size: 18px;
+  font-weight: 400;
+  color: #a0522d;
+}
+
+.plan.featured .plan-price span {
+  color: #fff;
+}
+
+.plan-total {
+  margin: 12px 0 0;
+  font-size: 17px;
+}
+
+.plan-total s {
+  font-weight: 700;
+}
+
+.plan-perday {
+  display: inline-block;
+  margin: 10px 0 0;
+  padding: 4px 12px;
+  font-size: 16px;
+  border: 1px dashed #a0522d;
+  border-radius: 12px;
+}
+
+.plan.featured .plan-perday {
+  border-color: #f0d9c8;
+}
+
+/* Button */
+.plan-btn {
+  display: block;
+  margin: 0px 16px ;
+  padding: 16px 0;
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 12px;
+  color: #fff;
+  background: #b5703f;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.plan-btn-white {
+  background: #fff;
+  color: #a0522d;
+  box-shadow: none;
+}
+
+.plan-btn-brown {
+  background: #a0522d;
+}
+
+/* Payment: ek hi image */
+.payments {
+  display: block;
+  width: calc(100% - 40px);
+  max-width: 340px;
+  height: auto;
+  margin: 14px auto 0;
+}
+
+.plan-refill {
+  margin: 14px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .pricing-sec {
+    padding: 30px 16px;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .plan-badge {
+    font-size: 13px;
+  }
+
+  /* Left: pouch, right: units, pct, price, total, per-day */
+  .plan-top {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    grid-template-areas:
+      "visual units"
+      "visual pct"
+      "visual info";
+    column-gap: 14px;
+    align-items: center;
+    padding: 16px 14px 0;
+    text-align: left;
+  }
+
+  .plan-visual {
+    grid-area: visual;
+    margin: 0;
+  }
+
+  .plan-units {
+    grid-area: units;
+    flex: none;
+    font-size: 24px;
+    text-align: left;
+  }
+
+  .plan-pct {
+    grid-area: pct;
+    flex: none;
+    margin: 4px 0 0;
+    font-size: 13px;
+    line-height: 1.3;
+    text-align: left;
+  }
+
+  .plan-info {
+    grid-area: info;
+    flex: none;
+    margin-top: 8px;
+  }
+
+  .plan-pouch {
+    width: 100%;
+    height: auto;
+    max-height: 150px;
+    object-fit: contain;
+  }
+
+  .plan-price {
+    margin: 0;
+    font-size: 32px;
+  }
+
+  .plan-price span {
+    font-size: 14px;
+  }
+
+  .plan-total {
+    margin: 6px 0 0;
+    font-size: 13px;
+  }
+
+  .plan-perday {
+    margin: 8px 0 0;
+    font-size: 12px;
+    padding: 3px 8px;
+  }
+
+  .plan-btn {
+    margin: 16px 14px 0;
+    font-size: 20px;
+    padding: 13px 0;
+  }
+
+  .payments {
+    width: calc(100% - 28px);
+    max-width: 300px;
+    margin-top: 12px;
+  }
+
+  .plan-refill {
+    font-size: 11px;
+    margin-top: 10px;
+  }
+}
+
+.guarantee-sec {
+  background: #fff;
+  color: #1b2830;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 60px 20px;
+}
+
+.guarantee-title {
+  max-width: 1100px;
+  margin: 0 auto 60px;
+  text-align: center;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.guarantee-title .accent {
+  color: #a0522d;
+}
+
+.guarantee-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.guarantee-badge {
+  flex: 0 0 250px;
+}
+
+.guarantee-badge img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.guarantee-text {
+  flex: 1;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.guarantee-text p {
+  margin: 0 0 18px;
+}
+
+.guarantee-text .strong {
+  font-weight: 700;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .guarantee-sec {
+    padding: 40px 16px;
+  }
+
+  .guarantee-title {
+    font-size: 26px;
+    margin-bottom: 30px;
+  }
+
+  .guarantee-grid {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .guarantee-badge {
+    flex: none;
+    width: 200px;
+  }
+
+  .guarantee-text {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .guarantee-text p {
+    margin-bottom: 14px;
+  }
+}
+
+.faq-sec {
+  background: #a0522d;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 90px 20px 100px;
+}
+
+.faq-wrap {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.faq-title {
+  text-align: center;
+  color: #fff;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 50px;
+}
+
+.faq-list {
+  max-width: 1220px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-item {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.faq-q {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 24px;
+  background: #fff;
+  border: none;
+  text-align: left;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111;
+  cursor: pointer;
+}
+
+.faq-q:focus-visible {
+  outline: 2px solid #a0522d;
+  outline-offset: -2px;
+}
+
+.faq-icon {
+  flex: 0 0 auto;
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 8px solid #a0522d;
+  transition: transform 0.2s ease;
+}
+
+.faq-item.is-open .faq-icon {
+  transform: rotate(180deg);
+}
+
+.faq-a {
+  padding: 0 24px 24px;
+}
+
+.faq-a[hidden] {
+  display: none;
+}
+
+.faq-a p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .faq-sec {
+    padding: 60px 16px 70px;
+  }
+
+  .faq-title {
+    font-size: 30px;
+    margin-bottom: 30px;
+  }
+
+  .faq-list {
+    gap: 12px;
+  }
+
+  .faq-q {
+    padding: 18px 16px;
+    font-size: 16px;
+  }
+
+  .faq-a {
+    padding: 0 16px 18px;
+  }
+
+  .faq-a p {
+    font-size: 15px;
+  }
+}
+
+.site-footer {
+  background: #fff;
+  color: #1b2830;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 40px 20px 36px;
+}
+
+.footer-logo {
+  display: block;
+  margin: 0 auto;
+  height: 40px;
+  width: auto;
+}
+
+.footer-links {
+  margin-top: 22px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.footer-links a {
+  color: #1b2830;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color:rgb(164 91 44);
+}
+
+.footer-links .sep {
+  margin: 0 4px;
+  font-size: 12px;
+}
+
+.footer-contact {
+  margin: 20px 0 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.footer-contact a {
+  color: #1b2830;
+  text-decoration: none;
+}
+
+.footer-disclaimer {
+  width: 660px;
+  max-width: 100%;
+  margin: 26px auto 0;
+  padding: 20px 26px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.footer-disclaimer p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.footer-copy {
+  margin: 26px 0 0;
+  font-size: 17px;
+}
+/* Jawab default mein band, sirf is-open par khulega */
+.faq-a {
+  display: none;
+  padding: 0 24px 24px;
+}
+
+.faq-item.is-open .faq-a {
+  display: block;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .site-footer {
+    padding: 30px 16px 28px;
+  }
+
+  .footer-logo {
+    height: 32px;
+  }
+
+  .footer-links {
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .footer-links .sep {
+    margin: 0 2px;
+  }
+
+  .footer-contact {
+    margin-top: 14px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .footer-disclaimer {
+    width: 100%;
+    margin-top: 22px;
+    padding: 16px 18px;
+  }
+
+  .footer-disclaimer p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .footer-copy {
+    margin-top: 22px;
+    font-size: 14px;
   }
 }
