@@ -77,7 +77,7 @@ html {
   color: #fff;
   text-align: center;
   padding: 9px 16px;
-  line-height: 18.8px;
+  line-height: 20.89px;
   font-size: 16px;
   letter-spacing: 0.078em;
   align-items: center;
@@ -207,7 +207,7 @@ html {
   display: flex;
   max-width: 478px;
   padding: 20px;
-  background: #f2cc66;
+  background: rgb(241 201 103);
   border: 2px solid rgba(235, 189, 76, 1);
   border-radius: 5px;
   min-height: 70px;
@@ -239,6 +239,7 @@ html {
   justify-content: center;
   gap: 8px;
   color: #d9342b;
+  line-height: 21.6px;
   font-weight: 700;
   font-size: 16px;
 }
@@ -327,6 +328,8 @@ html {
 @media (max-width: 480px) {
   .top-bar {
     min-height: 36.8px;
+    padding: 8px 16px;
+    line-height: 20.08px;
   }
 
   .logo {
@@ -388,21 +391,29 @@ html {
     width: 100%;
     font-size: 18px;
     padding: 16px;
-    line-height: 18px;
+    text-align: center;
+    line-height: 17px;
+  }
+  .as-seen-title{
+    line-height: 24px;
   }
 
   .note,
   .as-seen {
     width: 100%;
     font-size: 16px;
+    line-height: 24px;
   }
 
   .benefits li {
     margin-bottom: 12px;
   }
+  .benefits li:last-child {
+  margin-bottom: 10px;
+}
 
   .media-logos img {
-    height: 30.32px;
+    height: 30.72px;
   }
 }
 
@@ -446,8 +457,8 @@ html {
 
 .trust-icon {
   flex-shrink: 0;
-  width: 150px;
-  height: 150px;
+  width: 151px;
+  height: 151px;
 }
 
 .trust-icon img {
@@ -528,10 +539,15 @@ html {
   .trust-text h3 {
     font-size: 16px;
     line-height: 1.2;
+    margin: 0;
+    padding: 0;
   }
 
   .trust-text p {
+    margin: 0;
+    padding: 0;
     font-size: 14px;
+    line-height: 1.4;
   }
 }
 
@@ -624,7 +640,7 @@ html {
 .cs-content p {
   font-size: 20px;
   line-height: 32px;
-  color: #222;
+  color: rgb(14 14 14);
   margin-bottom: 24px;
 }
 
@@ -705,7 +721,7 @@ html {
   .cs-main-title {
     font-size: 26px;
     line-height: 1.2;
-    padding: 0 0 30px;
+    padding: 0 20px 40px 20px;
   }
 
   .cs-heading {
@@ -1337,6 +1353,7 @@ html {
   display: flex;
   align-items: center;
   gap: 17px;
+  margin-bottom: 40px;
 }
 
 .avatar {
@@ -1745,7 +1762,7 @@ html {
 /* Card */
 .plan {
   background: #f5f0eb;
-  color: #1b2830;
+  color: #303030;
   text-align: center;
   padding-bottom: 18px;
   border-radius: 12px;
@@ -1759,12 +1776,13 @@ html {
 
 /* Badge bar */
 .plan-badge {
-  height: 27px;
-  line-height: 27px;
-  font-size: 14px;
+  line-height: 19.5px;
+  font-size: 13px;
   font-weight: 700;
   text-transform: uppercase;
-  color: #fff;
+  padding-top: 4px;
+  padding-bottom: 3px;
+  color: rgb(248 242 238);
 }
 
 .plan-badge-green {
@@ -1785,15 +1803,15 @@ html {
 .plan-units {
   flex: 0 0 100%;
   margin: 0;
-  font-size: 34px;
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 41.6px;
 }
 
 .plan-pct {
   flex: 0 0 100%;
-  margin: 10px 0 0;
-  font-size: 17px;
+  margin: 4px 0 0;
+  font-size: 18px;
   font-weight: 700;
 }
 
@@ -1816,8 +1834,8 @@ html {
 }
 
 .plan-price {
-  margin: 18px 0 0;
-  font-size: 44px;
+  margin: 10px 0 0;
+  font-size: 42px;
   font-weight: 700;
   line-height: 1;
   color: #a0522d;
@@ -1838,8 +1856,8 @@ html {
 }
 
 .plan-total {
-  margin: 12px 0 0;
-  font-size: 17px;
+  margin: 6px 0 0;
+  font-size: 16px;
 }
 
 .plan-total s {
@@ -1848,21 +1866,27 @@ html {
 
 .plan-perday {
   display: inline-block;
-  margin: 10px 0 0;
-  padding: 4px 12px;
+  margin: 6px 0 0;
+  padding: 2px 8px;
+  background-color: rgb(255 255 255);
   font-size: 16px;
+  line-height: 24px;
   border: 1px dashed #a0522d;
   border-radius: 12px;
 }
+.bg{
+  background-color: rgb(255 255 255 / 22%);
+  border-color: rgba(255, 255, 255, 1) !important;
+}
 
 .plan.featured .plan-perday {
-  border-color: #f0d9c8;
+  border-color: rgb(164 91 44);
 }
 
 /* Button */
 .plan-btn {
   display: block;
-  margin: 0px 16px ;
+  margin: 0px 10px ;
   padding: 16px 0;
   font-size: 24px;
   font-weight: 700;
@@ -1878,9 +1902,20 @@ html {
   color: #a0522d;
   box-shadow: none;
 }
+.plan-btn-white:hover{
+   background: rgb(255 255 255) !important;
+   color: rgb(164 91 44) !important;
+   opacity: 0.95;
+}
+
 
 .plan-btn-brown {
   background: #a0522d;
+}
+.plan-btn:hover{
+  color: rgb(255 255 255);
+  background-color: rgba(184, 108, 57, 1);
+   opacity: 0.95;
 }
 
 /* Payment: ek hi image */
@@ -1901,7 +1936,7 @@ html {
 /* ===== MOBILE ===== */
 @media (max-width: 768px) {
   .pricing-sec {
-    padding: 30px 16px;
+    padding: 0px 20px;
   }
 
   .pricing-grid {
@@ -2007,7 +2042,7 @@ html {
 }
 
 .guarantee-title {
-  max-width: 1100px;
+  max-width: 1260px;
   margin: 0 auto 60px;
   text-align: center;
   font-size: 44px;
@@ -2020,15 +2055,16 @@ html {
 }
 
 .guarantee-grid {
-  max-width: 1200px;
+  max-width: 1260px;
+  padding: 0 20px;
   margin: 0 auto;
   display: flex;
   align-items: center;
-  gap: 60px;
+  gap: 50px;
 }
 
 .guarantee-badge {
-  flex: 0 0 250px;
+  flex: 0 0 310px;
 }
 
 .guarantee-badge img {
@@ -2039,7 +2075,7 @@ html {
 
 .guarantee-text {
   flex: 1;
-  font-size: 18px;
+  font-size: 20px;
   line-height: 1.6;
 }
 
@@ -2054,17 +2090,18 @@ html {
 /* ===== MOBILE ===== */
 @media (max-width: 768px) {
   .guarantee-sec {
-    padding: 40px 16px;
+    padding: 40px 0px;
   }
 
   .guarantee-title {
     font-size: 26px;
-    margin-bottom: 30px;
+    margin-bottom: 0px;
+    padding: 40px 20px;
   }
 
   .guarantee-grid {
     flex-direction: column;
-    gap: 30px;
+    gap: 24px;
   }
 
   .guarantee-badge {
@@ -2073,7 +2110,7 @@ html {
   }
 
   .guarantee-text {
-    font-size: 16px;
+    font-size: 18px;
     line-height: 1.55;
   }
 
@@ -2085,7 +2122,7 @@ html {
 .faq-sec {
   background: #a0522d;
   font-family: Arial, Helvetica, sans-serif;
-  padding: 90px 20px 100px;
+  padding: 96px 0px ;
 }
 
 .faq-wrap {
@@ -2098,16 +2135,16 @@ html {
   color: #fff;
   font-size: 44px;
   font-weight: 700;
-  line-height: 1.2;
-  margin: 0 0 50px;
+  line-height: 36px;
+  margin: 0 0 32px;
 }
 
 .faq-list {
-  max-width: 1220px;
+  max-width: 1260px;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
 }
 
 .faq-item {
@@ -2122,12 +2159,13 @@ html {
   justify-content: space-between;
   align-items: center;
   gap: 16px;
-  padding: 22px 24px;
+  padding: 20px;
   background: #fff;
   border: none;
   text-align: left;
   font-family: inherit;
-  font-size: 18px;
+  line-height: 26.09px;
+  font-size: 16px;
   font-weight: 700;
   color: #111;
   cursor: pointer;
@@ -2153,7 +2191,7 @@ html {
 }
 
 .faq-a {
-  padding: 0 24px 24px;
+  margin: 12px 0 16px;
 }
 
 .faq-a[hidden] {
@@ -2170,16 +2208,17 @@ html {
 /* ===== MOBILE ===== */
 @media (max-width: 768px) {
   .faq-sec {
-    padding: 60px 16px 70px;
+    padding: 40px  0px;
   }
 
   .faq-title {
-    font-size: 30px;
-    margin-bottom: 30px;
+    font-size: 26px;
+    margin-bottom: 32px;
   }
 
   .faq-list {
     gap: 12px;
+    padding: 0 20px;
   }
 
   .faq-q {
@@ -2264,7 +2303,7 @@ html {
 /* Jawab default mein band, sirf is-open par khulega */
 .faq-a {
   display: none;
-  padding: 0 24px 24px;
+  padding: 0 20px 20px;
 }
 
 .faq-item.is-open .faq-a {
@@ -2274,16 +2313,16 @@ html {
 /* ===== MOBILE ===== */
 @media (max-width: 768px) {
   .site-footer {
-    padding: 30px 16px 28px;
+    padding: 40px  20px ;
   }
 
   .footer-logo {
-    height: 32px;
+    height: 25px;
   }
 
   .footer-links {
     margin-top: 18px;
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.7;
   }
 
@@ -2293,7 +2332,7 @@ html {
 
   .footer-contact {
     margin-top: 14px;
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.6;
   }
 
@@ -2310,6 +2349,124 @@ html {
 
   .footer-copy {
     margin-top: 22px;
-    font-size: 14px;
+    font-size: 16px;
+  }
+}
+
+.steps-section {
+  background-color: #f5f0e8;
+  padding: 96px 0px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+.steps-title {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 48.4px;
+  color: #2a2a2a;
+  margin: 0 0 24px;
+}
+
+.steps-title span {
+  color: #a65d2e;
+}
+
+.steps-container {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+  max-width: 1260px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+.step-card {
+  background-color: rgb(255 255 255);
+  border: 3px solid #a65d2e;
+  border-radius: 8px;
+  width: 385px;
+  padding: 32px 24px ;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.step-heading {
+  font-size: 20px;
+  font-weight: 500;
+  color: #111;
+  text-transform: uppercase;
+  line-height: 30px;
+  margin: 0 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-text {
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #111;
+  margin: 0 0 16px;
+}
+
+.step-image-wrap {
+  width: 100%;
+  max-width: 320px;
+  margin: 16px auto 0;
+  border: 1px dashed #d9b99b;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.step-image-wrap img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .step-card {
+    width: 320px;
+    padding: 20px 14px 14px;
+  }
+  .steps-title {
+    font-size: 36px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .steps-section {
+    padding: 40px 0px;
+  }
+  .steps-title {
+    font-size: 26px;
+    line-height: 31.2px;
+  }
+  .step-card {
+    width: 100%;
+    max-width: 420px;
+  }
+  .step-heading {
+    min-height: auto;
+    margin-bottom: 8px;
+  }
+  .step-text{
+    margin-bottom: 8px;
+  }
+  .step-image-wrap{
+    margin: 0;
+    padding: 0;
+  }
+  .steps-container{
+    gap: 24px;
   }
 }
